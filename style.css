@@ -430,3 +430,13 @@ body {
     }
 
 }
+/* Keyboard Accessibility */
+
+.navbar a:focus-visible,
+.card a:focus-visible,
+#theme-toggle:focus-visible {
+
+    outline: 3px solid var(--primary-color);
+    outline-offset: 4px;
+
+}
